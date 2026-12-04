@@ -1,13 +1,13 @@
 # HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing
 
+[![IROS 2026](https://img.shields.io/badge/IEEE-IROS%202026-00629B.svg?style=for-the-badge)](https://doi.org/10.1109/IROS61738.2026.11777360)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.15257-df2a2a.svg?style=for-the-badge)](https://arxiv.org/abs/2603.15257)
 [![Hugging Face](https://img.shields.io/badge/🤗-Models%20%26%20Data-yellow?style=for-the-badge)](https://huggingface.co/armteam)
-[![Isaac Sim](https://img.shields.io/badge/Isaac%20Sim-Simulation-76B900?style=for-the-badge)]()
 [![YouTube](https://img.shields.io/badge/▶️-YouTube-FF0000?style=for-the-badge)](https://www.youtube.com/watch?v=rYLjZGsskqs)
 
 <hr style="border: 2px solid gray;"></hr>
 
-This is the code release for [*HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing*](https://arxiv.org/abs/2603.15257) (accepted to IROS 2026). 
+This is the code release for [*HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing*](https://doi.org/10.1109/IROS61738.2026.11777360), published at IROS 2026 (pp. 7111–7118; preprint on [arXiv](https://arxiv.org/abs/2603.15257)). 
 
 The repository is a fork of
 [LeRobot](https://github.com/huggingface/lerobot) that adds the **Crab**
@@ -118,16 +118,16 @@ pip install -e .
 
 ## Citation
 
-Preprint — the paper is under review and not yet published. If you use
-this code or the released checkpoints, please cite the IROS 2026 paper:
+If you use this code or the released checkpoints, please cite the IROS 2026 paper:
 
 ```bibtex
 @inproceedings{gubernatorov2026hapticvla,
-  title={HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing},
-  author={Gubernatorov, Konstantin and Sannikov, Mikhail and Mikhalchuk, Ilya and Kuznetsov, Egor and Artemov, Makar and Ouwatobi, Ogunwoye Faith and Fernando, Marcelino and Asanov, Artem and Guo, Ziang and Tsetserukou, Dzmitry},
-  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  note={arXiv:2603.15257},
-  year={2026}
+  title     = {HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing},
+  author    = {Gubernatorov, Konstantin and Sannikov, Mikhail and Mikhalchuk, Ilya and Kuznetsov, Egor and Artemov, Makar and Oluwatobi, Ogunwoye Faith and Fernando, Marcelino Julio and Asanov, Artem and Guo, Ziang and Tsetserukou, Dzmitry},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages     = {7111--7118},
+  year      = {2026},
+  doi       = {10.1109/IROS61738.2026.11777360}
 }
 ```
 
